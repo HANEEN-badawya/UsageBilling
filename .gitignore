@@ -1,0 +1,16 @@
+# Build
+bin/
+obj/
+
+# IDE
+.vs/
+.vscode/
+
+# User-specific
+*.user
+*.suo
+
+# Environment / secrets
+.env
+.env.*
+appsettings.Local.json
